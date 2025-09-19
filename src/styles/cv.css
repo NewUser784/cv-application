@@ -1,0 +1,70 @@
+.cv-container {
+    display: flex;
+    flex-direction: column;
+    width: 40%;
+    background-color: white;
+    border-radius: 15px;
+    padding: 50px;
+    min-width: 400px;
+}
+
+.cv {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+    font-size: calc(8px + 0.3vw);
+}
+
+.data-container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    gap: 20px;
+}
+
+.education-content {
+    align-self: stretch;
+}
+
+.experience {
+    align-self: stretch;
+}
+
+.user-contact-info {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+h1 {
+    display: flex;
+    justify-content: center;
+}
+
+h2 {
+    border-bottom: 1px solid black;
+}
+
+.school-period { 
+    display: flex;
+    justify-content: space-between;
+    font-weight: 600;
+}
+
+.job-period {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 600;
+}
+
+#cv-previous-but {
+    align-self: flex-start;
+    margin-top: 30%;
+}
+
+#cv-previous-but > button {
+    font-size: 16px;
+}
